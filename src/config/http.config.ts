@@ -23,4 +23,12 @@ const httpConfig = () => ({
 
 export const HTTPSTATUS = httpConfig();
 
+// * HttpStatusCodeType type:
+
+// Creates a union type of all possible status code values
+
+// Derived dynamically from the HTTPSTATUS object
+
+// Ensures type safety when using status codes
+/**If typeof HTTPSTATUS is the object type mentioned above, then keyof typeof HTTPSTATUS extracts all the literal string union types of the keys within that object. */
 export type HttpStatusCodeType = (typeof HTTPSTATUS)[keyof typeof HTTPSTATUS];
