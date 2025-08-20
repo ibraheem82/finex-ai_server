@@ -20,5 +20,10 @@ export const ErrorCodeEnum = {
 } as const;  // Makes object properties readonly and infers literal types for values:
 
 // All properties of the object become readonly.
+/** keyof operator:
 
+Extracts all property names (keys) from the object type
+
+Creates a union type of string literals representing each key */
+// * type ErrorCodeEnumType = "NOT_FOUND" | "UNAUTHORIZED" | "INVALID_INPUT";
 export type ErrorCodeEnumType = keyof typeof ErrorCodeEnum;
